@@ -5,7 +5,7 @@
   "author": "kzhrk <info@kzhrk.com>",
   "description": "A simple helpful robot for your Company",
   "dependencies": {
-    "hubot": "^2.19.0",
+    "hubot": "^14.0.0",
     "hubot-diagnostics": "0.0.2",
     "hubot-google-images": "^0.2.7",
     "hubot-google-translate": "^0.2.1",
